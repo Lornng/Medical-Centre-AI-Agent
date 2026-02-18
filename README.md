@@ -135,4 +135,3 @@ The application includes these mock departments:
 ## 📄 License
 
 MIT License
-# Medical-Centre-AI-Agent
