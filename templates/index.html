@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sunrise Medical Centre - Your trusted healthcare partner. Book appointments with our AI receptionist.">
+    <title>{{ app_name }} - {{ app_description }}</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <span class="logo-icon">🏥</span>
+                <span class="logo-text">{{ app_name }}</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#departments">Departments</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to {{ app_name }}</h1>
+            <p class="hero-subtitle">{{ app_description }}</p>
+            <p class="hero-description">
+                Experience exceptional healthcare with our team of dedicated professionals. 
+                Book your appointment instantly with our AI-powered receptionist.
+            </p>
+            <button class="btn btn-primary" onclick="openChat()">
+                <span class="btn-icon">💬</span>
+                Book an Appointment
+            </button>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🩺</div>
+                    <h3>Expert Care</h3>
+                    <p>Our team of experienced doctors and specialists provide top-quality healthcare services.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>24/7 Support</h3>
+                    <p>Our AI receptionist is available around the clock to help you book appointments.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Private</h3>
+                    <p>Your health information is protected with state-of-the-art security measures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments">
+        <div class="container">
+            <h2 class="section-title">Our Departments</h2>
+            <p class="section-subtitle">Comprehensive care across all medical specialties</p>
+            <div class="departments-grid" id="departments-container">
+                <!-- Departments will be loaded dynamically -->
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Loading departments...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Sunrise Medical Centre</h2>
+                    <p>
+                        For over 20 years, Sunrise Medical Centre has been providing exceptional healthcare 
+                        to our community. Our state-of-the-art facility combines cutting-edge medical 
+                        technology with compassionate care.
+                    </p>
+                    <p>
+                        We believe in making healthcare accessible and convenient. That's why we've 
+                        introduced our AI-powered receptionist to help you book appointments quickly 
+                        and efficiently, any time of day.
+                    </p>
+                    <ul class="about-list">
+                        <li>✓ Experienced medical professionals</li>
+                        <li>✓ Modern diagnostic equipment</li>
+                        <li>✓ Patient-centered approach</li>
+                        <li>✓ Convenient online booking</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>🏥</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>123 Health Street<br>Medical District, MD 12345</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>(02) 1234 5678<br>Emergency: (02) 9876 5432</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Hours</h3>
+                    <p>Mon-Fri: 8am - 6pm<br>Sat: 9am - 1pm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🏥</span>
+                    <span class="logo-text">{{ app_name }}</span>
+                </div>
+                <p class="footer-text">© 2026 {{ app_name }}. All rights reserved.</p>
+                <p class="footer-disclaimer">
+                    This service is for appointment booking only and does not provide medical advice.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <!-- Chat Toggle Button -->
+        <button class="chat-toggle" id="chat-toggle" onclick="toggleChat()">
+            <span class="chat-toggle-icon" id="chat-toggle-icon">💬</span>
+            <span class="chat-notification" id="chat-notification" style="display: none;">1</span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">🤖</div>
+                    <div class="chat-header-text">
+                        <h4>AI Receptionist</h4>
+                        <span class="chat-status" id="chat-status">Online</span>
+                    </div>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">✕</button>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <!-- Messages will be added dynamically -->
+            </div>
+            
+            <div class="chat-typing" id="chat-typing" style="display: none;">
+                <div class="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span class="typing-text">AI is typing...</span>
+            </div>
+            
+            <form class="chat-input-form" id="chat-form" onsubmit="sendMessage(event)">
+                <input 
+                    type="text" 
+                    id="chat-input" 
+                    placeholder="Type your message..." 
+                    autocomplete="off"
+                    disabled
+                >
+                <button type="submit" id="chat-send" disabled>
+                    <span>Send</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
